@@ -5,4 +5,7 @@ scikit-learn
 scipy
 numpy
 streamlit
+<<<<<<< HEAD
 
+=======
+>>>>>>> f46a4b74729fc1f2f8a8eb66049c5068451f1589
