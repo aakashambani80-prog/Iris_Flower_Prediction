@@ -11,7 +11,7 @@ st.set_page_config(
 )
 
 # Application title
-st.title("🌸 Iris Flower Prediction")
+st.title("🌸 Flower Prediction")
 st.write("Enter flower measurements to predict its species.")
 
 # Load trained model
